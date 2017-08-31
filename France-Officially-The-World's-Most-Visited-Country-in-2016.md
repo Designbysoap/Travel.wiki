@@ -1,0 +1,7 @@
+France has held the title of 'world's most popular tourist destination' for a number of years now, but concerns around security in the wake of last year's terror attacks had led many to assume that it would see a dramatic drop in visitors in 2016. 
+
+According to the [UNWTO ](http://www2.unwto.org) (United Nations World Tourism Organisation) however, France has retained its crown as the world's most visited country, welcoming over 82 million tourists in 2016 - [a drop of 2.2% on the previous year](https://www.ft.com/content/c968924e-7dc7-11e7-ab01-a13271d1ee9c). 
+
+Although the country saw fewer visitors than they did in 2015, the drop is far less pronounced than many had predicted, and recent Q2 2017 figures have shown that visitor numbers are back to where they were in 2015. Such a positive resurgence in tourists to the country has led to the French foreign ministry making a prediction of a record-breaking year for 2017, with the country now expected to see more than 88m international visitors this year. 
+
+It's no surprise that France is so popular - just look at [this comprehensive travel guide to France](www.oliverstravels.com/blog/france-travel-guide/) to see how much it has to offer tourists - but there was a real concern that tourists, particularly those from the US and Asia, would feel uncomfortable given the attacks of 2016. To see that this has had a minimal impact will be particularly encouraging to the French government and the tourist industry as a whole, who make approximately 40bn Euros per year from international visitors. 
